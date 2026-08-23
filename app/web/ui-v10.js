@@ -82,7 +82,7 @@
       </div>
       <div class="v10-directive">
         <small>Current directive</small>
-        <strong id="v10-directive-text">Idle â€” awaiting orders</strong>
+        <strong id="v10-directive-text">Idle - awaiting orders</strong>
       </div>`;
     return section;
   }
@@ -216,7 +216,7 @@
 
     const apply = () => {
       if(user && name) user.textContent = (name.textContent || 'standby').trim();
-      if(directive && status) directive.textContent = (status.textContent || 'Idle â€” awaiting orders').trim();
+      if(directive && status) directive.textContent = (status.textContent || 'Idle - awaiting orders').trim();
     };
     apply();
     if(name) new MutationObserver(apply).observe(name,{childList:true,subtree:true,characterData:true});

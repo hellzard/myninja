@@ -1,4 +1,4 @@
-/* MYNINJA UI v10 â€” ECLIPSE OPS
+/* MYNINJA UI v10 -- ECLIPSE OPS
    Total visual remake. Mobile-first, no dependency on the legacy layout geometry. */
 
 :root{
@@ -35,7 +35,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,[role=button]:focu
 }
 #ns-mobile-nav{display:none!important}
 
-/* LOGIN â€” completely new split-screen access gate */
+/* LOGIN -- completely new split-screen access gate */
 #auth-view{
   min-height:100dvh!important;padding:max(18px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right))
     max(18px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))!important;
@@ -148,7 +148,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,[role=button]:focu
   width:42px;height:42px;border:1px solid var(--e-line);border-radius:13px;color:#c1bdc6;background:#121217;display:grid;place-items:center;cursor:pointer
 }
 
-/* DESKTOP FRAME â€” rail + command deck + agent HUD */
+/* DESKTOP FRAME -- rail + command deck + agent HUD */
 .v10-frame{
   display:grid;grid-template-columns:76px minmax(0,1fr) minmax(280px,320px);gap:14px;align-items:start;min-width:0
 }
@@ -235,7 +235,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,[role=button]:focu
 .ns-mini-stat small{font-size:.55rem!important}
 .ns-mini-stat strong{font-size:.72rem!important}
 
-/* COMMAND DECK â€” asymmetrical mission dossiers */
+/* COMMAND DECK -- asymmetrical mission dossiers */
 .dashboard-grid{
   width:100%!important;min-width:0!important;height:auto!important;display:grid!important;
   grid-template-columns:repeat(12,minmax(0,1fr))!important;grid-auto-rows:178px;gap:12px!important
@@ -290,7 +290,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,[role=button]:focu
 .terminal-wrapper{width:100%!important;min-width:0!important;margin-top:12px!important}
 .terminal-header{display:flex!important;align-items:center!important;justify-content:space-between!important;margin:0 0 8px!important}
 .terminal-header h3{font-size:.78rem!important;text-transform:uppercase;letter-spacing:.1em;color:#c9c5ce}
-.terminal-header h3::before{content:"â—";margin-right:7px;color:var(--e-green);text-shadow:0 0 12px rgba(50,213,131,.8)}
+.terminal-header h3::before{content:"";display:inline-block;width:7px;height:7px;margin-right:7px;border-radius:50%;background:var(--e-green);box-shadow:0 0 12px rgba(50,213,131,.8);vertical-align:middle}
 .terminal-window{
   width:100%!important;height:246px!important;min-height:246px!important;padding:14px!important;overflow:auto!important;
   border:1px solid var(--e-line)!important;border-radius:18px!important;background:#08080c!important;
@@ -307,7 +307,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,[role=button]:focu
 }
 .v10-footer p{margin:0!important}.v10-footer p+ p{margin-top:4px!important}
 
-/* MODALS â€” side command drawer on desktop */
+/* MODALS -- side command drawer on desktop */
 .modal-overlay{
   align-items:stretch!important;justify-content:flex-end!important;padding:0!important;background:rgba(0,0,0,.70)!important;
   backdrop-filter:blur(8px)!important;-webkit-backdrop-filter:blur(8px)!important
