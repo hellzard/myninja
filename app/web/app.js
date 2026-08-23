@@ -59,7 +59,9 @@
   function initDesktopCanvas() {
     const canvas = document.getElementById('canvas-bg');
     if (!canvas) return;
-    const mobile = window.innerWidth <= 768 || window.matchMedia('(pointer: coarse)').matches;
+    const mobile = window.innerWidth <= 768 ||
+      window.matchMedia('(pointer: coarse)').matches ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (mobile) {
       canvas.style.display = 'none';
       return;
