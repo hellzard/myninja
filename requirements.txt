@@ -1,4 +1,4 @@
-fastapi==0.111.1
+fastapi==0.141.1
 Py3AMF==0.8.12
 requests==2.34.2
 uvicorn==0.30.4
