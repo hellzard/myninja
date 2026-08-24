@@ -1,5 +1,5 @@
 fastapi==0.111.1
-Py3AMF==0.8.12
+Py3AMF==0.9.1
 requests==2.34.2
 uvicorn==0.30.4
 httpx
